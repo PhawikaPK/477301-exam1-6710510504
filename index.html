@@ -33,7 +33,7 @@
         <h3>จุดเด่นของโฮมสเตย์เรา</h3>
         <ul>
           <li>บ้านพักติดริมแม่น้ำทุกหลัง พร้อมระเบียงชมวิวส่วนตัว</li>
-          <li>บริการอาหารเช้าพื้นบ้านและเครื่องดื่มสมุนไพรฟรี</li>
+          <li>บริการอาหารเช้าและเครื่องดื่มฟรี</li>
           <li>ฟรีเรือคายัคและอุปกรณ์ชูชีพสำหรับพายเล่น</li>
           <li>เวลาเช็คอิน 14:00 น. และเช็คเอาท์ 12:00 น.</li>
         </ul>
@@ -54,19 +54,19 @@
         </thead>
         <tbody>
           <tr>
-            <td>เรือนริมน้ำ 1 (เตียงเดี่ยว)</td>
+            <td>บ้านนริมน้ำ 1 (เตียงเดี่ยว)</td>
             <td>2 ท่าน</td>
             <td>อาหารเช้า + เรือคายัค</td>
             <td>1,200</td>
           </tr>
           <tr>
-            <td>เรือนชมสวน (เตียงคู่)</td>
+            <td>บ้านชมสวน (เตียงคู่)</td>
             <td>2-3 ท่าน</td>
             <td>อาหารเช้า + ชมสวนผลไม้</td>
             <td>1,500</td>
           </tr>
           <tr>
-            <td>เรือนใหญ่แฟมิลี่</td>
+            <td>บ้านนใหญ่แฟมิลี่</td>
             <td>4-6 ท่าน</td>
             <td>อาหารเช้า + เตาปิ้งย่างบาร์บีคิว</td>
             <td>2,800</td>
@@ -75,10 +75,53 @@
       </table>
     </section>
 
+    <section id="contact" class="content-section card">
+      <h2>แบบฟอร์มติดต่อและสำรองที่พัก</h2>
+      <form action="/submit-booking" method="post">
+        
+        <fieldset>
+          <legend>ข้อมูลผู้ติดต่อและการจอง</legend>
+
+          <div class="form-group">
+            <label for="fullname">ชื่อ - นามสกุล ผู้จอง:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="เช่น สมชาย ใจดี" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">อีเมลติดต่อ:</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">เบอร์โทรศัพท์ (10 หลัก):</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="0812345678" required>
+          </div>
+
+          <div class="form-group">
+            <label for="checkin-date">วันที่ต้องการเข้าพัก:</label>
+            <input type="date" id="checkin-date" name="checkin_date" required>
+          </div>
+
+          <div class="form-group">
+            <label for="guests">จำนวนผู้เข้าพัก (ท่าน):</label>
+            <input type="number" id="guests" name="guests" min="1" max="10" value="2" required>
+          </div>
+
+          <div class="form-group">
+            <label for="terms">
+              <input type="checkbox" id="terms" name="terms" required> ข้าพเจ้ายอมรับระเบียบการเข้าพักของโฮมสเตย์
+            </label>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn-submit">ส่งข้อมูลการจอง</button>
+      </form>
+    </section>
     </main>
 
     <footer>
-
+        <p>&copy; 2026 นอนเล่น โฮมสเตย์. สงวนลิขสิทธิ์</p>
+        <p>ผู้พัฒนาเว็บไซต์: ภวิกา จินเดหวา (6710510504)</p>
     </footer>
     
 </body>
